@@ -1,0 +1,6 @@
+blur {
+  passes 2
+  offset 5.0
+  noise 0.0
+  saturation 1
+}

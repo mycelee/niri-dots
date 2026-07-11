@@ -1,0 +1,131 @@
+binds {
+    //#"Shell"
+    Mod+X hotkey-overlay-title="App Launcher" { spawn "noctalia" "msg" "panel-toggle" "launcher"; }
+    Mod+Comma hotkey-overlay-title="App Launcher" { spawn "noctalia" "msg" "panel-toggle" "launcher"; }
+    Mod+Period hotkey-overlay-title="Emoji" { spawn "noctalia" "msg" "panel-toggle" "launcher" "/emo"; }
+    Mod+V hotkey-overlay-title="Clipboard" { spawn "noctalia" "msg" "panel-toggle" "clipboard"; }
+
+    // Mod+C hotkey-overlay-title="Unicode Search" { spawn "qs" "-c" "noctalia-shell" "ipc" "call" "plugin:unicode" "toggle"; }
+    Mod+M hotkey-overlay-title="Control Center" { spawn "noctalia" "msg" "panel-toggle" "control-center"; }
+
+    Mod+B hotkey-overlay-title="Wallpaper Changer" { spawn "noctalia" "msg" "panel-toggle" "wallpaper"; }
+    Alt+Mod+B hotkey-overlay-title="Wallpaper Search" { spawn "noctalia" "msg" "panel-toggle" "noctalia/wallhaven:browser";}
+    Mod+I hotkey-overlay-title="Settings" { spawn "noctalia" "msg" "settings-toggle"; }
+    Mod+L hotkey-overlay-title="Lock Screen" { spawn "noctalia" "msg" "session" "lock"; }
+
+    Mod+N hotkey-overlay-title="Notifications" { spawn "noctalia" "msg" "panel-toggle" "control-center" "notifications"; }
+    Alt+Mod+N hotkey-overlay-title="Clear notifications" { spawn "noctalia" "msg" "notification-clear-history"; }
+    Alt+Shift+Mod+N hotkey-overlay-title="Do Not Disturb" { spawn "noctalia" "msg" "notification-dnd-toggle"; }
+
+    Mod+Escape hotkey-overlay-title="Session" { spawn "noctalia" "msg" "panel-toggle" "session"; }
+    Mod+Slash hotkey-overlay-title="Hints" { show-hotkey-overlay; }
+
+    Mod+Tab { toggle-overview; }
+    Mod+O { toggle-overview; }
+    Mod+Alt+Q { quit; }
+
+    Print { screenshot; }
+    Alt+Print { screenshot-window; }
+    Shift+Print { screenshot-screen; }
+    Mod+Shift+S { screenshot; }
+    Mod+Shift+C hotkey-overlay-title="Color Picker" { spawn "~/.config/niri/scripts/color_picker.fish"; }
+    Mod+Shift+R hotkey-overlay-title="Record Screen" { spawn "noctalia" "msg" "plugin" "noctalia/screen_recorder:service" "all" "toggle"; }
+    Mod+Shift+I hotkey-overlay-title="Toggle Instant Replay" { spawn "noctalia" "msg" "plugin" "noctalia/screen_recorder:service" "all" "replay-toggle"; }
+    Mod+Shift+O hotkey-overlay-title="Save Instant Replay" { spawn "noctalia" "msg" "plugin" "noctalia/screen_recorder:service" "all" "replay-save"; }
+    // TODO: Mod+Shift+T hotkey-overlay-title="Timer" { spawn "qs" "-c" "noctalia-shell" "ipc" "call" "plugin:timer" "toggle"; }
+    // TODO: Mod+Shift+X hotkey-overlay-title="Screen Toolkit" { spawn "qs" "-c" "noctalia-shell" "ipc" "call" "plugin:screen-toolkit" "toggle"; }
+
+    Mod+Space hotkey-overlay-title="Switch Layout" { switch-layout "next"; }
+    XF86AudioRaiseVolume allow-when-locked=true hotkey-overlay-title="Volume Up" { spawn "noctalia" "msg" "volume-up"; }
+    XF86AudioLowerVolume allow-when-locked=true hotkey-overlay-title="Volume Down" { spawn "noctalia" "msg" "volume-down"; }
+    XF86AudioMute allow-when-locked=true hotkey-overlay-title="Mute" { spawn "noctalia" "msg" "volume-mute"; }
+    XF86Launch6 allow-when-locked=true hotkey-overlay-title="Mute Mic" { spawn "noctalia" "msg" "mic-mute"; }
+    XF86AudioNext allow-when-locked=true hotkey-overlay-title="Next" { spawn "playerctl" "next"; }
+    XF86AudioPlay allow-when-locked=true hotkey-overlay-title="Play/Pause" { spawn "playerctl" "play-pause"; }
+    XF86AudioPrev allow-when-locked=true hotkey-overlay-title="Previous" { spawn "playerctl" "previous"; }
+    XF86MonBrightnessUp allow-when-locked=true hotkey-overlay-title="Brightness Up"  { spawn "noctalia" "msg" "brightness-up"; }
+    XF86MonBrightnessDown allow-when-locked=true hotkey-overlay-title="Brightness Down" { spawn "noctalia" "msg" "brightness-down"; }
+
+    //#"Apps"
+    Mod+Return { spawn "kitty"; }
+    Mod+T { spawn "kitty"; }
+    Mod+W { spawn "zen-browser"; }
+    Mod+E { spawn "dolphin"; }
+    Ctrl+Shift+Escape { spawn "kitty" "-e" "btop"; }
+
+    //#"Workspaces"
+    Mod+1 { focus-workspace 1; }
+    Mod+2 { focus-workspace 2; }
+    Mod+3 { focus-workspace 3; }
+    Mod+4 { focus-workspace 4; }
+    Mod+5 { focus-workspace 5; }
+    Mod+6 { focus-workspace 6; }
+    Mod+7 { focus-workspace 7; }
+    Mod+8 { focus-workspace 8; }
+    Mod+9 { focus-workspace 9; }
+
+    Ctrl+Mod+1 { move-column-to-workspace 1; }
+    Ctrl+Mod+2 { move-column-to-workspace 2; }
+    Ctrl+Mod+3 { move-column-to-workspace 3; }
+    Ctrl+Mod+4 { move-column-to-workspace 4; }
+    Ctrl+Mod+5 { move-column-to-workspace 5; }
+    Ctrl+Mod+6 { move-column-to-workspace 6; }
+    Ctrl+Mod+7 { move-column-to-workspace 7; }
+    Ctrl+Mod+8 { move-column-to-workspace 8; }
+    Ctrl+Mod+9 { move-column-to-workspace 9; }
+
+    Ctrl+Mod+Shift+Down { move-workspace-down; }
+    Ctrl+Mod+Shift+Up { move-workspace-up; }
+
+    //#"Windows"
+    Mod+Q { close-window; }
+    Alt+Mod+Down { set-window-height "+5%"; }
+    Alt+Mod+Up { set-window-height "-5%"; }
+    Alt+Mod+Left { set-column-width "-5%"; }
+    Alt+Mod+Right { set-column-width "+5%"; }
+
+    Alt+Mod+1 { set-column-width "10%"; }
+    Alt+Mod+2 { set-column-width "20%"; }
+    Alt+Mod+3 { set-column-width "30%"; }
+    Alt+Mod+4 { set-column-width "40%"; }
+    Alt+Mod+5 { set-column-width "50%"; }
+    Alt+Mod+6 { set-column-width "60%"; }
+    Alt+Mod+7 { set-column-width "70%"; }
+    Alt+Mod+8 { set-column-width "80%"; }
+    Alt+Mod+9 { set-column-width "90%"; }
+    Alt+Mod+0 { set-column-width "100%"; }
+
+    Ctrl+Mod+Up { move-window-up-or-to-workspace-up; }
+    Ctrl+Mod+Down { move-window-down-or-to-workspace-down; }
+    Ctrl+Mod+Left { move-column-left; }
+    Ctrl+Mod+Right { move-column-right; }
+    Ctrl+Alt+Mod+Left { consume-or-expel-window-left; }
+    Ctrl+Alt+Mod+Right { consume-or-expel-window-right; }
+
+    Mod+F hotkey-overlay-title="Normalize/Maximize/Fullscreen" { spawn "~/.config/niri/scripts/switch_window_state.fish"; }
+    Mod+C { center-column; } // huge app rebind potential
+    Mod+Z { toggle-window-floating; }
+    Ctrl+Alt+Mod+Return { toggle-column-tabbed-display; }
+
+    Shift+Alt+Mod+Up { switch-preset-window-height-back; }
+    Shift+Alt+Mod+Down { switch-preset-window-height; }
+    Shift+Alt+Mod+Left { switch-preset-column-width-back; }
+    Shift+Alt+Mod+Right { switch-preset-column-width; }
+
+    Alt+Mod+R { reset-window-height; }
+
+    //#"Focus"
+    Mod+Up { focus-window-or-workspace-up; }
+    Mod+Down { focus-window-or-workspace-down; }
+    Mod+Left { focus-column-left-or-last; }
+    Mod+Right { focus-column-right-or-first; }
+    Ctrl+Mod+Space { switch-focus-between-floating-and-tiling; }
+
+    Mod+WheelScrollDown { focus-window-or-workspace-down; }
+    Mod+WheelScrollUp { focus-window-or-workspace-up; }
+
+    Mod+Shift+WheelScrollDown { focus-column-right-or-first; }
+    Mod+Shift+WheelScrollUp { focus-column-left-or-last; }
+    Mod+MouseForward { focus-column-right-or-first; }
+    Mod+MouseBack { focus-column-left-or-last; }
+}

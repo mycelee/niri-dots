@@ -1,0 +1,43 @@
+layout {
+    gaps 10
+    always-center-single-column
+    // empty-workspace-above-first
+
+    struts {
+        left 0
+        right 0
+        top 0
+        bottom 0
+    }
+
+    focus-ring { width 2; }
+    border { off; }
+    background-color "00000020"
+
+    default-column-width { proportion 0.5; }
+    center-focused-column "never"
+
+    preset-column-widths {
+        proportion 0.25;
+        proportion 0.5;
+        proportion 0.75;
+        proportion 1.0;
+        // fixed 1000;
+    }
+    preset-window-heights {
+        proportion 0.33333;
+        proportion 0.66667;
+        proportion 1.0;
+        // fixed 600;
+    }
+
+    tab-indicator {
+        width 8
+        gap 10
+        active-color "red"
+        length total-proportion=1.0
+        position "left"
+        place-within-column
+    }
+
+}

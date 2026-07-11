@@ -1,0 +1,16 @@
+layout {
+  background-color "transparent"
+}
+
+layer-rule {
+  match namespace="^noctalia-backdrop"
+  place-within-backdrop true
+}
+
+layer-rule {
+    match namespace="^noctalia-(bar-[^\"]+|dock|notification|panel|attached-panel|osd)$"
+    background-effect {
+        xray false
+        blur true
+    }
+}

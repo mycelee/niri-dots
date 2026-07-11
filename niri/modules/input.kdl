@@ -1,0 +1,24 @@
+input {
+    keyboard {
+        xkb {
+            layout "us,ru"
+            model ""
+            rules ""
+            variant ""
+            // options "grp:win_space_toggle"
+        }
+        repeat-delay 300
+        repeat-rate 25
+        track-layout "global"
+        numlock
+    }
+    touchpad {
+           // off
+           tap
+           dwt
+           natural-scroll
+           accel-speed 0.05
+       }
+
+    focus-follows-mouse max-scroll-amount="10%"
+}

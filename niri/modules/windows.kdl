@@ -1,0 +1,94 @@
+window-rule {
+    geometry-corner-radius 20
+    clip-to-geometry true
+
+    background-effect {
+        blur true
+        xray true
+    }
+}
+
+// Discord PiP
+window-rule {
+    match app-id="discord" title="^Discord Picture-in-Picture$"
+    open-floating true
+    default-column-width { fixed 480; }
+    default-window-height { fixed 270; }
+    default-floating-position x=32 y=32 relative-to="bottom-right"
+}
+
+// Browser PiP
+window-rule {
+    match title="^Picture-in-Picture$"
+    open-floating true
+    default-column-width { fixed 480; }
+    default-window-height { fixed 270; }
+    default-floating-position x=32 y=32 relative-to="bottom-left"
+}
+
+// Zen Browser
+window-rule {
+    match app-id="zen"
+    exclude title="^Picture-in-Picture$"
+
+    draw-border-with-background true
+    default-column-width { proportion 1.0; }
+}
+
+// Steam Notifications
+window-rule {
+    match app-id="steam" title=r#"^notificationtoasts_\d+_desktop$"#
+    open-floating true
+    open-focused false
+    default-floating-position x=0 y=0 relative-to="bottom-right"
+}
+
+// Noctalia Settings
+window-rule {
+    match app-id="dev.noctalia.noctalia-qs"
+
+    open-floating true
+
+    default-column-width { fixed 1080; }
+    default-window-height { fixed 920; }
+}
+
+// File opener
+window-rule {
+    match title="(?i)^Open Files?$"
+    open-floating true
+    default-column-width { proportion 0.5; }
+    default-window-height { proportion 0.8; }
+}
+
+// Terminal
+window-rule {
+    match app-id="kitty"
+
+    background-effect {
+        xray true
+    }
+}
+
+// Zed
+window-rule {
+    match app-id="dev.zed.Zed"
+
+    draw-border-with-background false
+}
+
+// qView
+window-rule {
+    match app-id="com.interversehq.qView"
+
+    open-floating true
+}
+
+// VPN App
+window-rule {
+    match app-id="org.interhive.sota.connect"
+
+    open-floating true
+    default-column-width { proportion 0.235; }
+    default-window-height { proportion 0.676; }
+}

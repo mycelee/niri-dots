@@ -1,0 +1,30 @@
+prefer-no-csd true
+
+debug { honor-xdg-activation-with-invalid-serial; }
+
+screenshot-path "~/Pictures/Screenshots/Screenshot from %Y-%m-%d %H-%M-%S.png"
+
+cursor {
+    xcursor-theme "default"
+    xcursor-size 24
+}
+
+hotkey-overlay {
+    skip-at-startup
+    hide-not-bound
+}
+
+include "./animations/fold-window.kdl"
+// Stable modules
+include "./modules/input.kdl"
+include "./modules/layout.kdl"
+include "./modules/monitors.kdl"
+include "./modules/v5_startup.kdl"
+include "./modules/v5_windows.kdl"
+include "./modules/v5_layers.kdl"
+include "./modules/effects.kdl"
+// include "./modules/binds.kdl"
+include "./modules/v5_binds.kdl"
+include "./modules/environment.kdl"
+// Auto-imports
+include "./noctalia.kdl"

@@ -1,0 +1,13 @@
+layer-rule {
+    match namespace="^noctalia-overview*"
+    place-within-backdrop true
+}
+
+layer-rule {
+    match namespace="^noctalia-bar-contents"
+
+    background-effect {
+        xray false
+        blur true
+    }
+}
